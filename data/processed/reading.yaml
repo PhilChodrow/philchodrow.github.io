@@ -406,8 +406,8 @@
 - title: 'The Beginning Comes After the End: Notes on a World of Change'
   authors:
   - Rebecca Solnit
-  status: reading
-  last_date_read: .nan
+  status: read
+  last_date_read: 2026
   review: .nan
   categories:
   - politics
@@ -421,6 +421,16 @@
   categories:
   - parenthood
   is_fiction: false
+- title: Never Let Me Go
+  authors:
+  - Kazuo Ishiguro
+  status: read
+  last_date_read: 2026
+  review: .nan
+  categories:
+  - dystopic
+  - science-fiction
+  is_fiction: true
 - title: A Tale for the Time Being
   authors:
   - Ruth Ozeki
@@ -789,7 +799,7 @@
 - title: "Zen Mind, Beginner's Mind: Informal Talks on Zen Meditation and Practice"
   authors:
   - Shunryu Suzuki
-  status: read
+  status: reading
   last_date_read: 2019
   review: .nan
   categories:
@@ -1156,6 +1166,16 @@
   review: .nan
   categories:
   - psychology
+  is_fiction: false
+- title: 'Adolf Hitler: The Definitive Biography'
+  authors:
+  - John Toland
+  status: read
+  last_date_read: 2019
+  review: .nan
+  categories:
+  - history
+  - biography
   is_fiction: false
 - title: A Memory Called Empire
   authors:
@@ -1554,6 +1574,14 @@
   - climate
   - science-fiction
   is_fiction: true
+- title: The Buried Giant
+  authors:
+  - Kazuo Ishiguro
+  status: reading
+  last_date_read: .nan
+  review: .nan
+  categories: []
+  is_fiction: false
 - title: Blood Over Bright Haven
   authors:
   - M.L. Wang
@@ -1641,6 +1669,14 @@
   - romance
   - fantasy
   is_fiction: true
+- title: The Life-Changing Magic of Tidying Up
+  authors:
+  - Marie Kondo
+  status: read
+  last_date_read: .nan
+  review: .nan
+  categories: []
+  is_fiction: false
 - title: Fourth Wing
   authors:
   - Rebecca Yarros
@@ -1671,6 +1707,15 @@
   review: .nan
   categories:
   - math
+  is_fiction: false
+- title: 'When Things Fall Apart: Heart Advice for Difficult Times'
+  authors:
+  - Pema Chödrön
+  status: reading
+  last_date_read: .nan
+  review: .nan
+  categories:
+  - buddhism
   is_fiction: false
 - title: The Hundred Thousand Kingdoms
   authors:
@@ -1812,6 +1857,17 @@
   review: .nan
   categories:
   - food
+  - memoir
+  is_fiction: false
+- title: "The Salt Stones: Seasons of a Shepherd's Life"
+  authors:
+  - Helen Whybrow
+  status: read
+  last_date_read: 2026
+  review: .nan
+  categories:
+  - nature
+  - vermont
   - memoir
   is_fiction: false
 - title: Translation State
@@ -2173,8 +2229,8 @@
 - title: Chain-Gang All-Stars
   authors:
   - Nana Kwame Adjei-Brenyah
-  status: reading
-  last_date_read: .nan
+  status: read
+  last_date_read: 2026
   review: .nan
   categories:
   - lgbtqia
@@ -2451,6 +2507,16 @@
   categories:
   - lgbtqia
   - fantasy
+  is_fiction: true
+- title: To Be Taught, If Fortunate
+  authors:
+  - Becky Chambers
+  status: read
+  last_date_read: 2026
+  review: .nan
+  categories:
+  - lgbtqia
+  - science-fiction
   is_fiction: true
 - title: 'These Truths: A History of the United States'
   authors:
